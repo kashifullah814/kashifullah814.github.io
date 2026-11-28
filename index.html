@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kashif Ullah | Software Engineer, DevOps &amp; Cloud</title>
+<meta name="description" content="Kashif Ullah: Software Engineering graduate from UST Bannu, learning DevOps and Cloud (Linux, Git, Networking, Docker, AWS). Open to trainee and junior roles.">
+<meta property="og:title" content="Kashif Ullah | DevOps &amp; Cloud">
+<meta property="og:description" content="Software Engineering graduate learning DevOps and Cloud. Projects, skills and free DevOps notes.">
+<meta property="og:image" content="assets/profile.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230b1220'/><text x='50' y='66' font-size='48' text-anchor='middle' fill='%2322d3ee' font-family='monospace'>KU</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b1220; --bg2:#0f1a2e; --card:#121f36; --line:#1f2f4d;
+  --text:#e6edf7; --muted:#93a4bf; --accent:#22d3ee; --accent2:#38bdf8; --green:#4ade80;
+  --mono:'JetBrains Mono',ui-monospace,monospace; --sans:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.65;font-size:16px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:rgba(11,18,32,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--mono);font-weight:600;color:var(--text)}
+.logo span{color:var(--accent)}
+nav ul{display:flex;gap:26px;list-style:none}
+nav ul a{color:var(--muted);font-size:14px;font-weight:500}
+nav ul a:hover{color:var(--text);text-decoration:none}
+
+/* hero */
+.hero{padding:88px 0 72px;background:radial-gradient(900px 420px at 85% 0%,rgba(34,211,238,.10),transparent 60%),radial-gradient(700px 380px at 0% 100%,rgba(56,189,248,.07),transparent 60%)}
+.hero .wrap{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--green);border:1px solid rgba(74,222,128,.35);background:rgba(74,222,128,.07);padding:6px 12px;border-radius:999px;margin-bottom:22px}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(74,222,128,.18)}
+h1{font-size:clamp(38px,5.2vw,58px);line-height:1.08;font-weight:800;letter-spacing:-1.2px}
+h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--muted);margin:20px 0 30px;max-width:560px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:10px;font-weight:600;font-size:15px;border:1px solid var(--line);color:var(--text);background:var(--card);transition:.2s}
+.btn:hover{text-decoration:none;border-color:var(--accent);transform:translateY(-1px)}
+.btn.primary{background:var(--accent);color:#04202a;border-color:var(--accent)}
+.btn svg{width:18px;height:18px}
+
+.terminal{background:#0a101c;border:1px solid var(--line);border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.45);overflow:hidden}
+.term-bar{display:flex;gap:7px;padding:12px 14px;background:#0e1626;border-bottom:1px solid var(--line)}
+.term-bar i{width:11px;height:11px;border-radius:50%}
+.term-body{padding:18px 20px 22px;font-family:var(--mono);font-size:13.5px;line-height:1.85;color:#cfe3ff}
+.term-body .p{color:var(--green)}
+.term-body .c{color:var(--accent)}
+.term-body .o{color:var(--muted)}
+.avatar{display:flex;align-items:center;gap:14px;padding:16px 20px;border-top:1px solid var(--line);background:#0e1626}
+.avatar img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--accent)}
+.avatar b{display:block;font-size:15px}
+.avatar small{color:var(--muted);font-size:13px}
+.cursor{display:inline-block;width:8px;height:15px;background:var(--accent);vertical-align:middle;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+/* sections */
+section{padding:76px 0;border-top:1px solid var(--line)}
+.kicker{font-family:var(--mono);color:var(--accent);font-size:13px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:10px}
+h2{font-size:32px;font-weight:800;letter-spacing:-.6px;margin-bottom:14px}
+.sub{color:var(--muted);max-width:640px;margin-bottom:38px}
+
+.about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:start}
+.about-grid p{color:#c8d4e6;margin-bottom:14px}
+.facts{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.facts div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.facts div:last-child{border-bottom:0}
+.facts span{color:var(--muted)}
+
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.skill h3{font-size:16px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.skill h3 em{font-style:normal;white-space:nowrap;font-family:var(--mono);font-size:11px;padding:3px 8px;border-radius:6px;background:rgba(34,211,238,.12);color:var(--accent)}
+.skill h3 em.learn{background:rgba(250,204,21,.12);color:#facc15}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-size:13px;padding:5px 10px;border-radius:7px;background:#0b1626;border:1px solid var(--line);color:#c8d4e6}
+
+.projects{display:grid;gap:20px}
+.project{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;display:grid;grid-template-columns:1fr auto;gap:24px;transition:.2s}
+.project:hover{border-color:rgba(34,211,238,.5)}
+.project h3{font-size:21px;margin-bottom:4px}
+.project .meta{font-family:var(--mono);font-size:12.5px;color:var(--accent);margin-bottom:14px}
+.project ul{list-style:none;color:#c8d4e6}
+.project li{padding-left:20px;position:relative;margin-bottom:7px;font-size:15px}
+.project li::before{content:"▹";position:absolute;left:0;color:var(--accent)}
+.project .links{display:flex;flex-direction:column;gap:10px;min-width:150px}
+.project .tags{margin-top:16px}
+.feature{border-color:rgba(34,211,238,.35);background:linear-gradient(180deg,rgba(34,211,238,.05),transparent 70%),var(--card)}
+
+.timeline{position:relative;padding-left:28px}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.t-item{position:relative;margin-bottom:28px}
+.t-item::before{content:"";position:absolute;left:-28px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.t-item.done::before{background:var(--accent)}
+.t-item time{font-family:var(--mono);font-size:12.5px;color:var(--accent)}
+.t-item h3{font-size:17px;margin:2px 0 4px}
+.t-item p{color:var(--muted);font-size:15px}
+
+.contact{text-align:center}
+.contact .sub{margin:0 auto 30px}
+.contact .btns{justify-content:center}
+
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:13.5px;text-align:center}
+
+@media (max-width:860px){
+  .hero .wrap,.about-grid{grid-template-columns:1fr}
+  .hero{padding:56px 0}
+  nav ul{display:none}
+  .project{grid-template-columns:1fr}
+  .project .links{flex-direction:row;flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo">kashif<span>@</span>devops:~$</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="badge"><i></i>Open to Trainee &amp; Junior roles</div>
+      <h1>Hi, I'm Kashif Ullah.<br><span class="grad">Learning DevOps &amp; Cloud</span><br>one command at a time.</h1>
+      <p class="lead">Software Engineering graduate from UST Bannu. I work with Linux, Git and networking, and I'm building towards Docker, CI/CD and AWS. I also turn what I learn into free beginner notes.</p>
+      <div class="btns">
+        <a class="btn primary" href="#projects">View projects</a>
+        <a class="btn" href="https://github.com/kashifullah814" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+          GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/kashifullah814" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2ZM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2ZM7.1 20.5H3.5V9h3.6v11.5ZM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0Z"/></svg>
+          LinkedIn</a>
+        <a class="btn" href="assets/Kashif_Ullah_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+      </div>
+    </div>
+
+    <div class="terminal" aria-label="Terminal showing a short introduction">
+      <div class="term-bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div>
+      <div class="term-body">
+        <div><span class="p">kashif@ubuntu</span>:<span class="c">~</span>$ whoami</div>
+        <div class="o">Software Engineering Graduate</div>
+        <div><span class="p">kashif@ubuntu</span>:<span class="c">~</span>$ cat skills.txt</div>
+        <div class="o">linux  git  networking  html/css  mysql</div>
+        <div><span class="p">kashif@ubuntu</span>:<span class="c">~</span>$ ls learning/</div>
+        <div class="o">docker/  ci-cd/  aws/  kubernetes/</div>
+        <div><span class="p">kashif@ubuntu</span>:<span class="c">~</span>$ git commit -m "keep learning" <span class="cursor"></span></div>
+      </div>
+      <div class="avatar">
+        <img src="assets/profile.jpg" alt="Kashif Ullah">
+        <div><b>Kashif Ullah</b><small>Khyber Pakhtunkhwa, Pakistan</small></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="kicker">01 / About</div>
+    <h2>A software engineer heading into DevOps</h2>
+    <div class="about-grid">
+      <div>
+        <p>I completed my BS in Software Engineering at the University of Science and Technology, Bannu in 2026. For my final year project I led a three-member team that built a finance management portal for the university's finance department.</p>
+        <p>Now I'm learning DevOps step by step: Linux, networking and Git first, then Docker, CI/CD and AWS. Every topic I learn, I write up as simple beginner notes and share them on LinkedIn, because explaining something is the best way to really understand it.</p>
+        <p>I'm looking for a trainee, intern or junior role in DevOps, Cloud, System Administration or IT Support, where I can learn from a real team and grow fast.</p>
+      </div>
+      <div class="facts">
+        <div><span>Degree</span><b>BS Software Engineering</b></div>
+        <div><span>University</span><b>UST Bannu</b></div>
+        <div><span>Graduation</span><b>2026</b></div>
+        <div><span>Focus</span><b>DevOps &amp; Cloud</b></div>
+        <div><span>Location</span><b>KPK, Pakistan</b></div>
+        <div><span>Work mode</span><b>On-site · Hybrid · Remote</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="kicker">02 / Skills</div>
+    <h2>What I work with</h2>
+    <p class="sub">Honest levels: what I can already use, and what I'm learning right now.</p>
+    <div class="skills">
+      <div class="skill"><h3>Linux <em>hands-on</em></h3>
+        <div class="tags"><span>Ubuntu</span><span>File system</span><span>Permissions</span><span>Users &amp; groups</span><span>Processes</span><span>apt</span></div></div>
+      <div class="skill"><h3>Networking <em>hands-on</em></h3>
+        <div class="tags"><span>IP &amp; CIDR</span><span>Ports</span><span>DNS</span><span>HTTP/HTTPS</span><span>TCP vs UDP</span><span>ping · curl · dig</span></div></div>
+      <div class="skill"><h3>Version Control <em>hands-on</em></h3>
+        <div class="tags"><span>Git</span><span>GitHub</span><span>Branching</span><span>Pull requests</span><span>reset · revert</span><span>.gitignore</span></div></div>
+      <div class="skill"><h3>Web &amp; Database <em>hands-on</em></h3>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>Bootstrap</span><span>MySQL</span><span>XAMPP / LAMPP</span></div></div>
+      <div class="skill"><h3>DevOps &amp; Cloud <em class="learn">learning</em></h3>
+        <div class="tags"><span>Shell scripting</span><span>Docker</span><span>Jenkins</span><span>GitHub Actions</span><span>AWS</span><span>Kubernetes</span></div></div>
+      <div class="skill"><h3>Soft skills <em>hands-on</em></h3>
+        <div class="tags"><span>Team leadership</span><span>Presenting</span><span>Technical writing</span><span>Self-learning</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="kicker">03 / Projects</div>
+    <h2>Things I've built and shared</h2>
+    <p class="sub">My final year project, a free notes series, and the practice repos where I learn Git.</p>
+    <div class="projects">
+
+      <article class="project feature">
+        <div>
+          <h3>University Finance Management System (UFMS)</h3>
+          <div class="meta">Final Year Project · Group Leader · 2026</div>
+          <ul>
+            <li>Led a 3-member team to build a web portal for the university finance department, with separate Admin, Accountant, Student and Staff portals.</li>
+            <li>Covers fee collection, vouchers, payroll, budgets and financial reports such as Trial Balance and Budget Utilization.</li>
+            <li>Live admin dashboard with charts, PDF export of reports and email notifications.</li>
+            <li>Presented the project and scored 20/20 in the internal FYP evaluation.</li>
+          </ul>
+          <div class="tags"><span>PHP</span><span>MySQL</span><span>Bootstrap</span><span>Chart.js</span><span>PHPMailer</span></div>
+        </div>
+        <div class="links">
+          <a class="btn" href="https://github.com/kashifullah814/ufms" target="_blank" rel="noopener">View code</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div>
+          <h3>DevOps Notes Series</h3>
+          <div class="meta">Technical writing · LinkedIn · Dec 2026 – Feb 2027</div>
+          <ul>
+            <li>Beginner-friendly notes on Linux, Git, Shell Scripting, Networking, Docker, CI/CD, AWS, Kubernetes, Terraform, Ansible and Monitoring.</li>
+            <li>Published as a weekly 12-part carousel series, one topic every Wednesday.</li>
+          </ul>
+          <div class="tags"><span>Linux</span><span>Git</span><span>Docker</span><span>AWS</span><span>Kubernetes</span></div>
+        </div>
+        <div class="links">
+          <a class="btn" href="assets/Linux_Commands_for_DevOps.pdf" target="_blank" rel="noopener">Free Linux notes</a>
+          <a class="btn" href="https://www.linkedin.com/in/kashifullah814/recent-activity/all/" target="_blank" rel="noopener">Follow series</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div>
+          <h3>Git &amp; GitHub Practice + Portfolio</h3>
+          <div class="meta">Practice repos · HTML / CSS</div>
+          <ul>
+            <li>Public repositories where I practise real Git workflows: restore, reset, revert and branching.</li>
+            <li>This portfolio website, hosted for free on GitHub Pages.</li>
+          </ul>
+          <div class="tags"><span>Git</span><span>GitHub Pages</span><span>HTML</span><span>CSS</span></div>
+        </div>
+        <div class="links">
+          <a class="btn" href="https://github.com/kashifullah814?tab=repositories" target="_blank" rel="noopener">All repos</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="journey">
+  <div class="wrap">
+    <div class="kicker">04 / Journey</div>
+    <h2>Education &amp; learning path</h2>
+    <p class="sub">Where I've been and what's next.</p>
+    <div class="timeline">
+      <div class="t-item done">
+        <time>2022 – 2026</time>
+        <h3>BS Software Engineering, UST Bannu</h3>
+        <p>Final year project: University Finance Management System (Group Leader).</p>
+      </div>
+      <div class="t-item done">
+        <time>2026</time>
+        <h3>DevOps Zero to Hero (Batch 9), TrainWithShubham</h3>
+        <p>Completed Linux, Networking for DevOps and Git &amp; GitHub. Now on shell scripting, Docker, CI/CD, AWS and Kubernetes.</p>
+      </div>
+      <div class="t-item">
+        <time>Dec 2026 – Feb 2027</time>
+        <h3>12-week DevOps Notes Series on LinkedIn</h3>
+        <p>One beginner topic every week, from Git to a full DevOps roadmap and interview Q&amp;A.</p>
+      </div>
+      <div class="t-item">
+        <time>Next</time>
+        <h3>First DevOps / Cloud role</h3>
+        <p>Looking for a trainee or junior position to learn from a real team.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="kicker">05 / Contact</div>
+    <h2>Let's work together</h2>
+    <p class="sub">Hiring for a trainee or junior role, or want to talk DevOps? I reply quickly on email and LinkedIn.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:kashifullah814@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/kashifullah814" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/kashifullah814" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Kashif Ullah · Built with HTML &amp; CSS · Hosted on GitHub Pages</div>
+</footer>
+
+</body>
+</html>
